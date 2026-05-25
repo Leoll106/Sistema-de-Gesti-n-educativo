@@ -6,14 +6,14 @@ const AUTH_STORAGE_KEY = 'sge-cfe-auth'
 
 const MOCK_USER: AlumnoProfile = {
   cedula: '22243234',
-  nombre: 'Andrea Florencia Rodríguez Garcia',
+  nombre: 'Usuario Prueba Mockup Portafolio',
   carrera: '01 - Magisterio',
   especialidad: 'Maestro de Educación Primaria',
   centro: "IINN - Institutos Normales 'María Stagnero de Munar' y 'Joaquín R. Sánchez'",
   año: 3,
   modalidad: 'Presencial',
   turno: 'Matutino',
-  email: 'andrearodriguez@gmail.com',
+  email: 'ausuarioprueba@gmail.com',
   telefono: '26061808',
   celular: '094622541',
   direccion: 'Av. 7 Garibaldi, Paso Carrasco',
