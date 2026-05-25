@@ -67,7 +67,7 @@ const firstName = auth.user?.nombre?.split(' ')[0] ?? 'Estudiante'
       <div :class="['bg-white rounded-[8px] shadow-sm border border-border px-6 py-5', visible ? 'card-enter' : 'opacity-0']">
         <div class="flex items-start justify-between gap-4">
           <div>
-            <h1 class="text-2xl font-bold text-gray-900 mb-1">Bienvenida, {{ firstName }} 👋</h1>
+            <h1 class="text-2xl font-bold text-gray-900 mb-1">Bienvenido, {{ firstName }} 👋</h1>
             <p class="text-gray-500 text-sm">{{ auth.user?.carrera }} · {{ auth.user?.especialidad }}</p>
             <p class="text-gray-400 text-xs mt-0.5">{{ auth.user?.centro }}</p>
           </div>
